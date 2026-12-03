@@ -1,0 +1,34 @@
+[
+    {
+        "username": "hgtu",
+        "password": "$2y$10$GFblq5Tnlko\/GrkGSt\/EgOkwRPMM5CDscSnQ54Xg0f\/Rpbo.ZaSxm"
+    },
+    {
+        "username": "henry",
+        "password": "$2y$10$6hSMmTd68AWhtSfUpYNQFeFPfKhAYsHjHMf4CcS9yJbfCl.ApZKm."
+    },
+    {
+        "username": "paul",
+        "password": "$2y$10$rh7CMJ1RGROgNfik8CDHseVwVcNs7iAx6IEmMQpd09nclHwgd.ApO"
+    },
+    {
+        "username": "test",
+        "password": "$2y$10$wB5vnWRsMSXIWn.fcrxJduwMkYj33DAIlFx9xEiuf5beaouswdFjy"
+    },
+    {
+        "username": "young",
+        "password": "$2y$10$6UPcGvBsOqdGuW0rPM0ZuOp0ZVjSW5z4BhM87WVa5VJOe5qmX6fOS"
+    },
+    {
+        "username": "jack",
+        "password": "$2y$10$QbmIGkBCd9gQnTZoNiO8JOzEZOLjvMhEJWFCRjaQzGH1N9Yt9jDUe"
+    },
+    {
+        "username": "George",
+        "password": "$2y$10$0ApRBoG.0BF9l3gVlFIkFObUAhYmqq9F1L.xaofumErYwMCX0z6yC"
+    },
+    {
+        "username": "Paul",
+        "password": "$2y$10$9BxZl.CGOEjiEgAJv8650.XjWVjdsM0JZyAt.6G4IWjvIW0YMpwIW"
+    }
+]
